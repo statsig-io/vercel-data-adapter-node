@@ -1,12 +1,11 @@
 lockfileVersion: 5.4
 
 overrides:
-  '@babel/preset-env>@babel/plugin-transform-modules-systemjs': 7.29.4
-  '@istanbuljs/load-nyc-config>js-yaml': 3.15.2
+  '@istanbuljs/load-nyc-config>js-yaml': ^3.15.2
 
 specifiers:
   '@babel/core': ^7.26.10
-  '@babel/preset-env': 7.29.5
+  '@babel/preset-env': ^7.29.5
   '@babel/preset-typescript': ^7.27.0
   '@types/jest': ^28.1.8
   '@types/node': ^20.14.10
@@ -149,7 +148,7 @@ packages:
     dependencies:
       '@babel/compat-data': 7.29.17
       '@babel/helper-validator-option': 7.29.17
-      browserslist: 4.24.4
+      browserslist: 4.29.6
       lru-cache: 5.1.1
       semver: 6.3.1
     dev: true
@@ -188,18 +187,6 @@ packages:
       semver: 6.3.1
     transitivePeerDependencies:
       - supports-color
-    dev: true
-
-  /@babel/helper-create-regexp-features-plugin/7.27.0_@babel+core@7.26.10:
-    resolution: {integrity: sha512-fO8l08T76v48BhpNRW/nQ0MxfnSdoSKUJBMjubOAYffsVuGG5qOfMq7N6Es7UJvi7Y8goXXo07EfcHZXDPuELQ==}
-    engines: {node: '>=6.9.0'}
-    peerDependencies:
-      '@babel/core': ^7.0.0
-    dependencies:
-      '@babel/core': 7.26.10
-      '@babel/helper-annotate-as-pure': 7.29.17
-      regexpu-core: 6.2.0
-      semver: 6.3.1
     dev: true
 
   /@babel/helper-create-regexp-features-plugin/7.29.17_@babel+core@7.26.10:
@@ -731,7 +718,7 @@ packages:
       '@babel/core': ^7.0.0
     dependencies:
       '@babel/core': 7.26.10
-      '@babel/helper-create-regexp-features-plugin': 7.27.0_@babel+core@7.26.10
+      '@babel/helper-create-regexp-features-plugin': 7.29.17_@babel+core@7.26.10
       '@babel/helper-plugin-utils': 7.29.17
     dev: true
 
@@ -1444,7 +1431,7 @@ packages:
     dependencies:
       '@babel/core': 7.26.10
       '@babel/helper-plugin-utils': 7.29.17
-      '@babel/types': 7.27.0
+      '@babel/types': 7.29.17
       esutils: 2.0.3
     dev: true
 
@@ -1507,7 +1494,7 @@ packages:
       '@babel/parser': 7.29.17
       '@babel/template': 7.29.17
       '@babel/types': 7.29.17
-      debug: 4.4.0
+      debug: 4.4.3
     transitivePeerDependencies:
       - supports-color
     dev: true
@@ -3270,12 +3257,6 @@ packages:
       esprima: 4.0.1
     dev: true
 
-  /jsesc/3.0.2:
-    resolution: {integrity: sha512-xKqzzWXDttJuOcawBt4KnKHHIf5oQ/Cxax+0PWFG+DFDgHNAdi+TXECADI+RYiFUMmx8792xsMbbgXj4CwnP4g==}
-    engines: {node: '>=6'}
-    hasBin: true
-    dev: true
-
   /jsesc/3.1.0:
     resolution: {integrity: sha512-/sM3dO2FOzXjKQhJuo0Q173wf2KOo8t4I8vHy6lF9poUp7bKT0/NHE8fPX23PwfhnykfqnC2xRxOnVw5XuGIaA==}
     engines: {node: '>=6'}
@@ -3560,13 +3541,6 @@ packages:
     resolution: {integrity: sha512-/LLMVyas0ljjAtoYiPqYiL8VWXzUUdThrmU5+n20DZv+a+ClRoevUzw5JxU+Ieh5/c87ytoTBV9G1FiKfNJdmg==}
     dev: true
 
-  /regenerate-unicode-properties/10.2.0:
-    resolution: {integrity: sha512-DqHn3DwbmmPVzeKj9woBadqmXxLvQoQIwu7nopMc72ztvxVmVk2SBhSnx67zuye5TP+lJsb/TBQsjLKhnDf3MA==}
-    engines: {node: '>=4'}
-    dependencies:
-      regenerate: 1.5.0
-    dev: true
-
   /regenerate-unicode-properties/10.3.0:
     resolution: {integrity: sha512-9ns8odR8e9q3otKeHj3DE80jZYKg6zVeZKE+zQmRKXFoVUcuiTGeO6iusDhPRoIQQPVPRvH+SfBhrTud4eczuw==}
     engines: {node: '>=4'}
@@ -3574,24 +3548,8 @@ packages:
       regenerate: 1.5.0
     dev: true
 
-  /regenerate/1.4.2:
-    resolution: {integrity: sha512-zrceR/XhGYU/d/opr2EKO7aRHUeiBI8qjtfHqADTwZd6Szfy16la6kqD0MIUs5z5hx6AaKa+PixpPrR289+I0A==}
-    dev: true
-
   /regenerate/1.5.0:
     resolution: {integrity: sha512-1s+CxXjJ71i7LNVy8nYwg47XV4y6lAnOEhsMtSKq3WpmPfhl9LuKlTqKIn/3yUpE8lBz+W+TT88Bxyhnr0U4yw==}
-    dev: true
-
-  /regexpu-core/6.2.0:
-    resolution: {integrity: sha512-H66BPQMrv+V16t8xtmq+UC0CBpiTBA60V8ibS1QVReIp8T1z8hwFxqcGzm9K6lgsN7sB5edVH8a+ze6Fqm4weA==}
-    engines: {node: '>=4'}
-    dependencies:
-      regenerate: 1.4.2
-      regenerate-unicode-properties: 10.2.0
-      regjsgen: 0.8.0
-      regjsparser: 0.12.0
-      unicode-match-property-ecmascript: 2.0.0
-      unicode-match-property-value-ecmascript: 2.2.0
     dev: true
 
   /regexpu-core/6.5.5:
@@ -3608,13 +3566,6 @@ packages:
 
   /regjsgen/0.8.0:
     resolution: {integrity: sha512-RvwtGe3d7LvWiDQXeQw8p5asZUmfU1G/l6WbUXeHta7Y2PEIvBTwH6E2EfmYUK8pxcxEdEmaomqyp0vZZ7C+3Q==}
-    dev: true
-
-  /regjsparser/0.12.0:
-    resolution: {integrity: sha512-cnE+y8bz4NhMjISKbgeVJtqNbtf5QpjZP+Bslo+UqkIt9QPnX9q095eiRRASJG1/tz6dlNr6Z5NsBiWYokp6EQ==}
-    hasBin: true
-    dependencies:
-      jsesc: 3.0.2
     dev: true
 
   /regjsparser/1.0.1:
@@ -3860,11 +3811,6 @@ packages:
     dependencies:
       unicode-canonical-property-names-ecmascript: 2.0.1
       unicode-property-aliases-ecmascript: 2.1.0
-    dev: true
-
-  /unicode-match-property-value-ecmascript/2.2.0:
-    resolution: {integrity: sha512-4IehN3V/+kkr5YeSSDDQG8QLqO26XpL2XP3GQtqwlT/QYSECAwFztxVHjlbh0+gjJ3XmNLS0zDsbgs9jWKExLg==}
-    engines: {node: '>=4'}
     dev: true
 
   /unicode-match-property-value-ecmascript/2.2.1:
